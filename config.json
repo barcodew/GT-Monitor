@@ -1,0 +1,18 @@
+{
+  "source_url": "https://gist.githubusercontent.com/Galangrs/22b5c1862e275a14dbbd9adef3103250/raw/config.json",
+
+  "poll_interval_seconds": 5,
+  "timezone": "Asia/Makassar",
+  "log_to_console": true,
+
+  "webhookId": "1280438937927684139", 
+  "webhookToken": "dFcqF4KWTKk1suICkCSEeUS7-_xHOkXI-R8ZScurjK2mMpKpt4ezM3UlWD9FeohDw005",
+  "messageId": "1433022092894277684",
+
+  "min_player_change_notify": 1,
+  "banrate_delta_notify": 0.001,
+
+  "post_every_tick": true,          
+  "only_edit_message": true,        
+  "use_embed": true                 
+}

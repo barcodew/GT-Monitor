@@ -1,0 +1,209 @@
+{
+  "players_last": 75064,
+  "banrate_last": 0.059999998658895,
+  "server_maint_last": false,
+  "nuke_world_last": 0,
+  "ban_player_last": 0,
+  "mods": {
+    "orangejuice": {
+      "currently_online": false,
+      "_session_start": null,
+      "first_seen_ts": 1761812841,
+      "last_seen_ts": 1762579585,
+      "last_session_seconds": 1212,
+      "last_idle": false,
+      "last_undercover": false
+    },
+    "pharaohboi": {
+      "currently_online": false,
+      "_session_start": null,
+      "first_seen_ts": 1761812841,
+      "last_seen_ts": 1761814659,
+      "last_session_seconds": 1818,
+      "last_idle": true,
+      "last_undercover": false
+    },
+    "iplayfuls": {
+      "currently_online": false,
+      "_session_start": null,
+      "first_seen_ts": 1761812841,
+      "last_seen_ts": 1762500079,
+      "last_session_seconds": 7292,
+      "last_idle": true,
+      "last_undercover": false
+    },
+    "windyplay": {
+      "currently_online": true,
+      "_session_start": 1762834126,
+      "first_seen_ts": 1761812841,
+      "last_seen_ts": 1762834982,
+      "last_session_seconds": 4861,
+      "last_idle": false,
+      "last_undercover": false
+    },
+    "3volv3": {
+      "currently_online": false,
+      "_session_start": null,
+      "first_seen_ts": 1761812841,
+      "last_seen_ts": 1762783753,
+      "last_session_seconds": 2428,
+      "last_idle": true,
+      "last_undercover": false
+    },
+    "alienbear": {
+      "currently_online": false,
+      "_session_start": null,
+      "first_seen_ts": 1761812841,
+      "last_seen_ts": 1762783447,
+      "last_session_seconds": 2426,
+      "last_idle": false,
+      "last_undercover": false
+    },
+    "kailyx": {
+      "currently_online": false,
+      "_session_start": null,
+      "first_seen_ts": 1761814356,
+      "last_seen_ts": 1762833218,
+      "last_session_seconds": 6063,
+      "last_idle": false,
+      "last_undercover": true
+    },
+    "oilla": {
+      "currently_online": false,
+      "_session_start": null,
+      "first_seen_ts": 1761815266,
+      "last_seen_ts": 1762789821,
+      "last_session_seconds": 2114,
+      "last_idle": true,
+      "last_undercover": false
+    },
+    "moniuet": {
+      "currently_online": false,
+      "_session_start": null,
+      "first_seen_ts": 1761820734,
+      "last_seen_ts": 1762672841,
+      "last_session_seconds": 2126,
+      "last_idle": true,
+      "last_undercover": false
+    },
+    "caitriona": {
+      "currently_online": false,
+      "_session_start": null,
+      "first_seen_ts": 1761835327,
+      "last_seen_ts": 1762814415,
+      "last_session_seconds": 6370,
+      "last_idle": true,
+      "last_undercover": false
+    },
+    "pinuski": {
+      "currently_online": false,
+      "_session_start": null,
+      "first_seen_ts": 1761835327,
+      "last_seen_ts": 1762646467,
+      "last_session_seconds": 3031,
+      "last_idle": true,
+      "last_undercover": false
+    },
+    "misthios": {
+      "currently_online": true,
+      "_session_start": 1762825027,
+      "first_seen_ts": 1761835327,
+      "last_seen_ts": 1762834982,
+      "last_session_seconds": 5472,
+      "last_idle": false,
+      "last_undercover": false
+    },
+    "jackbowe": {
+      "currently_online": false,
+      "_session_start": null,
+      "first_seen_ts": 1761836234,
+      "last_seen_ts": 1762832313,
+      "last_session_seconds": 3032,
+      "last_idle": true,
+      "last_undercover": false
+    },
+    "anarion": {
+      "currently_online": false,
+      "_session_start": null,
+      "first_seen_ts": 1761850528,
+      "last_seen_ts": 1762808952,
+      "last_session_seconds": 6370,
+      "last_idle": true,
+      "last_undercover": false
+    },
+    "asimovrust": {
+      "currently_online": false,
+      "_session_start": null,
+      "first_seen_ts": 1761856878,
+      "last_seen_ts": 1762610356,
+      "last_session_seconds": 31678,
+      "last_idle": true,
+      "last_undercover": false
+    },
+    "qadevone": {
+      "currently_online": false,
+      "_session_start": null,
+      "first_seen_ts": 1761893338,
+      "last_seen_ts": 1762781931,
+      "last_session_seconds": 910,
+      "last_idle": false,
+      "last_undercover": false
+    },
+    "solabowe": {
+      "currently_online": false,
+      "_session_start": null,
+      "first_seen_ts": 1761899418,
+      "last_seen_ts": 1762798931,
+      "last_session_seconds": 2735,
+      "last_idle": true,
+      "last_undercover": false
+    },
+    "sadilus": {
+      "currently_online": false,
+      "_session_start": null,
+      "first_seen_ts": 1761912468,
+      "last_seen_ts": 1762795588,
+      "last_session_seconds": 10924,
+      "last_idle": false,
+      "last_undercover": true
+    },
+    "lunatary": {
+      "currently_online": false,
+      "_session_start": null,
+      "first_seen_ts": 1762020105,
+      "last_seen_ts": 1762469112,
+      "last_session_seconds": 2735,
+      "last_idle": true,
+      "last_undercover": false
+    },
+    "aureliuslucille": {
+      "currently_online": false,
+      "_session_start": null,
+      "first_seen_ts": 1762055802,
+      "last_seen_ts": 1762579888,
+      "last_session_seconds": 169,
+      "last_idle": true,
+      "last_undercover": false
+    },
+    "hollowdragon": {
+      "currently_online": false,
+      "_session_start": null,
+      "first_seen_ts": 1762276622,
+      "last_seen_ts": 1762788915,
+      "last_session_seconds": 1208,
+      "last_idle": false,
+      "last_undercover": true
+    }
+  },
+  "seen_today_date": "2025-11-11",
+  "seen_today": [
+    "caitriona",
+    "kailyx",
+    "sadilus",
+    "misthios",
+    "solabowe",
+    "anarion",
+    "windyplay",
+    "jackbowe"
+  ]
+}

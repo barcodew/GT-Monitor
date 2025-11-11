@@ -1,0 +1,12 @@
+{
+  "name": "mod-monitor-webhook",
+  "version": "1.0.0",
+  "description": "Monitor moderator/player/banrate from gist and send updates to a webhook",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
